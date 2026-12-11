@@ -163,5 +163,178 @@
   },
   "effortLevel": "medium",
   "skipDangerousModePermissionPrompt": true,
-  "theme": "light"
+  "theme": "light",
+  "modelPicker": {
+    "replaceBuiltInOptions": true,
+    "options": [
+      {
+        "model": "claude-fable-5",
+        "description": "10× · 可能自动降级 Opus 5"
+      },
+      {
+        "model": "claude-fable-5-1",
+        "description": "7× · 可能自动降级 Opus 5"
+      },
+      {
+        "model": "claude-fable-5-2",
+        "description": "6× · 可能自动降级 Opus 5"
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "description": "0.1× / >100k 0.5× · 1M"
+      },
+      {
+        "model": "claude-opus-4-6",
+        "description": "5×"
+      },
+      {
+        "model": "claude-opus-4-7",
+        "description": "5×"
+      },
+      {
+        "model": "claude-opus-4-8",
+        "description": "5×"
+      },
+      {
+        "model": "claude-opus-5",
+        "description": "5×"
+      },
+      {
+        "model": "claude-opus-5-5",
+        "description": "3.5×"
+      },
+      {
+        "model": "claude-sonnet-4-6",
+        "description": "3×"
+      },
+      {
+        "model": "claude-sonnet-5",
+        "description": "2.5×"
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "description": "2.5× · 日常 medium/high"
+      },
+      {
+        "model": "deepseek-v4-flash",
+        "label": "DeepSeek V4 Flash",
+        "description": "0.4–0.8× 峰谷"
+      },
+      {
+        "model": "deepseek-v4-flash-zy",
+        "label": "DeepSeek V4 Flash ZY",
+        "description": "0.3× → 路由 v4.1-flash-zy"
+      },
+      {
+        "model": "deepseek-v4-pro",
+        "label": "DeepSeek V4 Pro",
+        "description": "1.5–3× 峰谷"
+      },
+      {
+        "model": "deepseek-v4-pro-zy",
+        "label": "DeepSeek V4 Pro ZY",
+        "description": "0.3× → 路由 v4.1-flash-zy"
+      },
+      {
+        "model": "deepseek-v4.1-flash",
+        "label": "DeepSeek V4.1 Flash",
+        "description": "0.15–0.3× 峰谷"
+      },
+      {
+        "model": "deepseek-v4.1-flash-zy",
+        "label": "DeepSeek V4.1 Flash ZY",
+        "description": "0.3× 自部署 1017"
+      },
+      {
+        "model": "gpt-5.4",
+        "label": "GPT 5.4",
+        "description": "1.5×"
+      },
+      {
+        "model": "gpt-5.4-mini",
+        "label": "GPT 5.4 Mini",
+        "description": "0.35× · 网关不可用(552)"
+      },
+      {
+        "model": "gpt-5.5",
+        "label": "GPT 5.5",
+        "description": "2× · 272K"
+      },
+      {
+        "model": "gpt-5.6-luna",
+        "label": "GPT 5.6 Luna",
+        "description": "0.1–0.15× · 1M"
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "label": "GPT 5.6 Sol",
+        "description": "2–2.5× · 1M"
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "label": "GPT 5.6 Terra",
+        "description": "1–1.5× · 1M"
+      },
+      {
+        "model": "gpt-6-astra",
+        "label": "GPT 6 Astra",
+        "description": "2.5–4.5× · 1M"
+      },
+      {
+        "model": "gpt-6-luna",
+        "label": "GPT 6 Luna",
+        "description": "0.05–0.1× · 1M"
+      },
+      {
+        "model": "gpt-6-sol",
+        "label": "GPT 6 Sol",
+        "description": "1–1.5× · 1M"
+      },
+      {
+        "model": "gpt-6.1-sol",
+        "label": "GPT 6.1 Sol",
+        "description": "0.7–1× · 1M"
+      },
+      {
+        "model": "gpt-6.1-terra",
+        "label": "GPT 6.1 Terra",
+        "description": "0.3–0.5× · 仅 OpenAI 协议"
+      },
+      {
+        "model": "gpt-6.2-astra",
+        "label": "GPT 6.2 Astra",
+        "description": "1.5–3× · 1M"
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "label": "GPT 6.2 Sol",
+        "description": "0.7–1× · 1M"
+      },
+      {
+        "model": "qwen-3.8-free",
+        "label": "Qwen 3.8 Free",
+        "description": "免费 · 200K"
+      },
+      {
+        "model": "qwen3.6-plus",
+        "label": "Qwen 3.6 Plus",
+        "description": "1× / >256k 4×"
+      },
+      {
+        "model": "qwen3.7-max",
+        "label": "Qwen 3.7 Max",
+        "description": "3× · 限时5折"
+      },
+      {
+        "model": "qwen3.7-plus",
+        "label": "Qwen 3.7 Plus",
+        "description": "1× / >256k 3×"
+      },
+      {
+        "model": "qwen3.8-flash",
+        "label": "Qwen 3.8 Flash",
+        "description": "0.4×"
+      }
+    ]
+  }
 }

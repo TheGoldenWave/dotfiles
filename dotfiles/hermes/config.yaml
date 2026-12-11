@@ -338,6 +338,8 @@ custom_providers:
       context_length: 1000000
     qwen3.7-plus:
       context_length: 1000000
+    qwen3.8-flash:
+      context_length: 1000000
   name: coding-plan
 dashboard:
   basic_auth:
