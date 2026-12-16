@@ -311,6 +311,11 @@
         "description": "0.7–1× · 1M"
       },
       {
+        "model": "gpt-6.3-astra",
+        "label": "GPT 6.3 Astra",
+        "description": "1.5–3× · 1M"
+      },
+      {
         "model": "qwen-3.8-free",
         "label": "Qwen 3.8 Free",
         "description": "免费 · 200K"
