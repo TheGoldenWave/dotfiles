@@ -204,6 +204,10 @@
         "description": "3.5×"
       },
       {
+        "model": "claude-opus-5-6",
+        "description": "3.5×"
+      },
+      {
         "model": "claude-sonnet-4-6",
         "description": "3×"
       },
@@ -213,6 +217,10 @@
       },
       {
         "model": "claude-sonnet-5-5",
+        "description": "2.5× · 日常 medium/high"
+      },
+      {
+        "model": "claude-sonnet-5-6",
         "description": "2.5× · 日常 medium/high"
       },
       {
@@ -244,6 +252,26 @@
         "model": "deepseek-v4.1-flash-zy",
         "label": "DeepSeek V4.1 Flash ZY",
         "description": "0.3× 自部署 1017"
+      },
+      {
+        "model": "gemini-4-carbon",
+        "label": "Gemini 4 Carbon",
+        "description": "4× · 推荐 agy cli"
+      },
+      {
+        "model": "gemini-4-helium",
+        "label": "Gemini 4 Helium",
+        "description": "1.5× · 推荐 agy cli"
+      },
+      {
+        "model": "gemini-4-hydrogen",
+        "label": "Gemini 4 Hydrogen",
+        "description": "1.5× · 推荐 agy cli"
+      },
+      {
+        "model": "gemini-4-neon",
+        "label": "Gemini 4 Neon",
+        "description": "3× · 推荐 agy cli"
       },
       {
         "model": "gpt-5.4",

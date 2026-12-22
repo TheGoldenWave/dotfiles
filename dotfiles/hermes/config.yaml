@@ -282,11 +282,15 @@ custom_providers:
       context_length: 200000
     claude-opus-5-5:
       context_length: 200000
+    claude-opus-5-6:
+      context_length: 200000
     claude-sonnet-4-6:
       context_length: 200000
     claude-sonnet-5:
       context_length: 200000
     claude-sonnet-5-5:
+      context_length: 200000
+    claude-sonnet-5-6:
       context_length: 200000
     deepseek-v4-flash:
       context_length: 128000
@@ -300,6 +304,14 @@ custom_providers:
       context_length: 128000
     deepseek-v4.1-flash-zy:
       context_length: 128000
+    gemini-4-carbon:
+      context_length: 1000000
+    gemini-4-helium:
+      context_length: 1000000
+    gemini-4-hydrogen:
+      context_length: 1000000
+    gemini-4-neon:
+      context_length: 1000000
     gpt-5.4:
       context_length: 1000000
     gpt-5.4-mini:
